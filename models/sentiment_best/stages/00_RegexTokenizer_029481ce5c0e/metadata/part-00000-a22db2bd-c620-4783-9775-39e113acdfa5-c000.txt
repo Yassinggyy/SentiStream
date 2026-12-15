@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.RegexTokenizer","timestamp":1797184712225,"sparkVersion":"4.2.1","uid":"RegexTokenizer_029481ce5c0e","paramMap":{"inputCol":"text_clean","minTokenLength":2,"outputCol":"tokens","pattern":"[^a-z0-9#']+"},"defaultParamMap":{"gaps":true,"minTokenLength":1,"outputCol":"RegexTokenizer_029481ce5c0e__output","pattern":"\\s+","toLowercase":true}}

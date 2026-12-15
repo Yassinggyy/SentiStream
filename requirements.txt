@@ -1,0 +1,9 @@
+# SentiStream — dépendances Python (Java 17 requis pour Spark 4)
+pyspark==4.2.1
+graphframes-py==0.12.3
+numpy>=2.0
+pandas>=2.2
+pyarrow>=20          # pyarrow 19 ne lit pas le Parquet écrit par Spark 4.2
+streamlit==1.45.1
+plotly>=5.24
+kafka-python>=2.1   # source Kafka du flux temps réel

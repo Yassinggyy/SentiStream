@@ -1,0 +1,26 @@
+# Données : 908 Mo, régénérées par scripts/prepare_sentiment140.py puis run_etl.py
+data/
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
+
+# binaires Hadoop pour Windows (winutils.exe, hadoop.dll) : à placer soi-même dans hadoop/bin
+hadoop/
+
+# sujet du module (document de l'enseignante)
+Projet.pdf
+
+# Python / Node / outils
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+node_modules/
+.claude/
+.vscode/
+.idea/
+
+# documents de travail de l'équipe (gardés en local) : seul le rapport est publié
+Proposition_Projet_SentiStream.pdf
+docs/*
+!docs/Rapport_SentiStream.pdf
